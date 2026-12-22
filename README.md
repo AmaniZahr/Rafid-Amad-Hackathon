@@ -631,7 +631,7 @@ sequenceDiagram
 ```
 #
 
-#### 6.2.2 Readiness Certificate Generation *(New)*
+#### 6.2.2 Readiness Certificate Generation 
 
 ```mermaid
 %%{init: {
